@@ -1,0 +1,11 @@
+import pandas as pd
+df = pd.read_csv('data/Group4_Revised_Cybersecurity_Risk_Dataset.csv')
+print('Total rows:', len(df))
+print()
+print('Target class distribution:')
+print(df['Cybersecurity_Risk_Level'].value_counts())
+print()
+print('Percentage:')
+print((df['Cybersecurity_Risk_Level'].value_counts(normalize=True)*100).round(2))
+print()
+print('Columns:', list(df.columns))

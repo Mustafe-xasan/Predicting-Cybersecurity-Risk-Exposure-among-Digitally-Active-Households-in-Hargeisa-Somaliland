@@ -1,0 +1,65 @@
+{
+  "model": "Random Forest",
+  "version": "v2.0-RandomForest",
+  "threshold": 0.25,
+  "train": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "validation": {
+    "accuracy": 0.8574,
+    "precision": 0.8639,
+    "recall": 0.8574,
+    "f1": 0.8514
+  },
+  "test": {
+    "accuracy": 0.8973,
+    "precision": 0.8989,
+    "recall": 0.8973,
+    "f1": 0.8974
+  },
+  "auroc": 0.9641,
+  "auroc_per_class": {
+    "High": 0.9834,
+    "Low": 0.9613,
+    "Medium": 0.9107
+  },
+  "per_class_test": {
+    "Low":    { "precision": 0.9349, "recall": 0.9349, "f1": 0.9349, "support": 307 },
+    "Medium": { "precision": 0.8663, "recall": 0.8278, "f1": 0.8466, "support": 180 },
+    "High":   { "precision": 0.7660, "recall": 0.9231, "f1": 0.8372, "support": 40  }
+  },
+  "confusion_matrix": {
+    "labels": ["Low", "Medium", "High"],
+    "matrix": [
+      [287, 20,  0],
+      [ 20, 149, 11],
+      [  0,  3,  36]
+    ]
+  },
+  "feature_importances": {
+    "Internet_Usage_Frequency": 0.1086,
+    "Cybersecurity_Awareness":  0.0931,
+    "Suspicious_Link_Clicks":   0.0820,
+    "Smartphone_Usage_Hours":   0.0676,
+    "Social_Media_Usage_Hours": 0.0615,
+    "Password_Reuse":           0.0600,
+    "Previous_Cyber_Incident":  0.0563,
+    "Phishing_Awareness":       0.0571,
+    "Public_WiFi_Usage":        0.0464,
+    "Two_Factor_Authentication":0.0384
+  },
+  "dataset": {
+    "total_rows": 3502,
+    "train_rows": 2451,
+    "val_rows": 525,
+    "test_rows": 526,
+    "class_distribution": {
+      "Low": 2042,
+      "Medium": 1196,
+      "High": 264
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+    "Education_Level": [
+        "Other",
+        "No Formal Education",
+        "Diploma",
+        "Postgraduate",
+        "Bachelor",
+        "Secondary",
+        "Primary"
+    ],
+    "Occupation": [
+        "Self-Employed",
+        "Private Employee",
+        "Business Owner",
+        "Student",
+        "Housewife",
+        "Government Employee",
+        "Unemployed"
+    ],
+    "Housing_Type": [
+        "Permanent House",
+        "Semi-Permanent House",
+        "Apartment",
+        "Temporary Shelter"
+    ],
+    "Economic_Status": [
+        "Average",
+        "Good",
+        "Poor",
+        "Very Good",
+        "Very Poor"
+    ],
+    "Living_Condition": [
+        "Good",
+        "Average",
+        "Very Good",
+        "Poor",
+        "Very Poor"
+    ],
+    "Internet_Usage_Frequency": [
+        "Rarely",
+        "Several times daily",
+        "Weekly",
+        "Daily"
+    ],
+    "Cybersecurity_Awareness": [
+        "High",
+        "Medium",
+        "Low"
+    ],
+    "Mobile_Money_Usage_Frequency": [
+        "Monthly",
+        "Weekly",
+        "Never",
+        "Daily"
+    ],
+    "Phishing_Awareness": [
+        "High",
+        "Medium",
+        "Low"
+    ],
+    "Cybersecurity_Risk_Level": [
+        "Low",
+        "Medium",
+        "High"
+    ]
+}
